@@ -77,7 +77,9 @@ var CONTACT = {
 정적 파일이므로 Vercel·Netlify·Cloudflare Pages·GitHub Pages 어디든 폴더 루트를 그대로 올리면 됩니다.
 
 **현재 라이브**: GitHub Pages — https://leehongseok2024-png.github.io/bareun-detailing/
-저장소: https://github.com/leehongseok2024-png/bareun-detailing (`main` 브랜치 루트, `.nojekyll` 포함)
+저장 위치: https://github.com/leehongseok2024-png/leehongseok2024-png.github.io 의 `bareun-detailing/` 폴더 (사용자 사이트 저장소, `main`)
+- 이 폴더(`site/bareun-detailing/`)가 원본이고, 배포는 `sh work/deploy-bareun-site.sh "커밋 메시지"`로 원본을 그 폴더에 복사해 푸시합니다. 푸시 후 1~2분 안에 라이브에 반영됩니다.
+- 곰출장세차는 같은 저장소의 `/gom-carwash/`, 루트는 곰 사이트로 넘기는 안내 페이지입니다.
 
 - 서브패스 배포이므로 모든 에셋·링크는 상대경로(`assets/...`, `styles.css`)입니다. `/assets/...` 같은 루트 절대경로를 쓰지 마세요.
 - `404.html`은 `<base href="/bareun-detailing/">`로 기준 경로를 고정해 두었습니다. 저장소 이름이나 도메인이 바뀌면 이 값과 아래 주소들을 함께 수정하세요.
