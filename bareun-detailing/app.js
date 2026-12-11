@@ -361,6 +361,33 @@
     });
   }
 
+  /* ---------------- Site photos lightbox (실시공) ---------------- */
+  var workDialog = $('#workDialog');
+  if (workDialog && typeof workDialog.showModal === 'function') {
+    var workImg = $('#workDialogImg');
+    var workCap = $('#workDialogCap');
+    $$('[data-work]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var cap = btn.getAttribute('data-cap') || '';
+        workImg.setAttribute('src', btn.getAttribute('data-work'));
+        workImg.setAttribute('alt', cap);
+        var w = btn.querySelector('img');
+        if (w) {
+          workImg.setAttribute('width', w.getAttribute('width') || '');
+          workImg.setAttribute('height', w.getAttribute('height') || '');
+        }
+        if (workCap) workCap.textContent = cap;
+        workDialog.showModal();
+      });
+    });
+    $$('[data-work-close]').forEach(function (btn) {
+      btn.addEventListener('click', function () { workDialog.close(); });
+    });
+    workDialog.addEventListener('click', function (e) {
+      if (e.target === workDialog) workDialog.close();
+    });
+  }
+
   /* ---------------- Year ---------------- */
   var year = $('#year');
   if (year) year.textContent = String(new Date().getFullYear());
