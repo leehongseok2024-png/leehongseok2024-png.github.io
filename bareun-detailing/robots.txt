@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leehongseok2024-png.github.io/bareun-detailing/sitemap.xml
